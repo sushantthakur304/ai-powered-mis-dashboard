@@ -7,7 +7,7 @@
 
 ## Result
 
-**12 passed, 0 failed, 0 skipped.** The backend test suite completed in 0.27 seconds during this verification run.
+**12 passed, 0 failed, 0 skipped.** The backend test suite completed in 0.28 seconds during the local verification run.
 
 ## Test cases
 
@@ -28,11 +28,11 @@
 
 ## Important boundary
 
-This run verifies backend functions only. Streamlit is listed in requirements.txt but was not installed in this environment, so the live browser interface was not launched or manually tested. Do not treat static layout previews as screenshots of a running application.
+This run verifies backend functions only. Streamlit is listed in requirements.txt but was not installed in this environment, so the live Streamlit browser interface was not launched or manually tested. The browser-rendered dashboard design preview is not a runtime screenshot of Streamlit.
 
 ## Reproduction
 
-    pip install -r requirements.txt
+    python -m pip install -r requirements.txt
     python -m pytest tests -v
     streamlit run app.py
 
