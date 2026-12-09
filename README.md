@@ -12,6 +12,7 @@ A locally runnable Streamlit prototype for structured sales MIS reporting. It su
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
+python generate_sample.py
 python -m pytest tests -v
 streamlit run app.py
 ```
@@ -20,7 +21,7 @@ Open `http://localhost:8501`.
 
 ## Main workflow
 
-1. Load the simulated sample or upload CSV/XLSX.
+1. Click **Load Simulated Demo Dataset** (the app generates the CSV if it is not present) or upload CSV/XLSX.
 2. Inspect columns, missing values and duplicates.
 3. Clean a working copy while preserving the raw input.
 4. Calculate available KPIs (revenue, orders, quantity, AOV, monthly trends).
