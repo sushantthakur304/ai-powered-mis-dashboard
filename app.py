@@ -22,6 +22,8 @@ for key, value in [('raw_df',None),('clean_df',None),('audit',None),('dataset_id
 with st.sidebar:
     st.header('Data source')
     if st.button('Load Simulated Demo Dataset',use_container_width=True):
+        if not Path('data/sample_sales.csv').exists():
+            import generate_sample  # creates deterministic simulated demo data
         st.session_state.raw_df=pd.read_csv('data/sample_sales.csv')
         st.session_state.clean_df=None; st.session_state.audit=None; st.session_state.dataset_id=None
     uploaded=st.file_uploader('Upload CSV or Excel',type=['csv','xlsx','xls'])
