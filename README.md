@@ -50,3 +50,4 @@ Authentication, role-based access, production hosting, live ERP integration and 
 ## Testing and evidence
 
 Run `python -m pytest tests -v`. Backend test output and the test execution report are in `reports/`. UI screenshots must be captured from an actual running app before being treated as runtime evidence; any static preview is labelled accordingly.
+ Here is the public link : https://ai-powered-mis-dashboard-nzgdalwraw2rnjurpr9uva.streamlit.app/
